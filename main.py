@@ -33,6 +33,10 @@ import aiohttp
 import ccxt.async_support as ccxt
 from dotenv import load_dotenv
 
+# Force UTF-8 for Windows console
+if sys.platform == 'win32':
+    sys.stdout.reconfigure(encoding='utf-8')
+
 # =============================================================================
 # Environment Configuration
 # =============================================================================

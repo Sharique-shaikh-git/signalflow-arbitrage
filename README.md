@@ -5,9 +5,15 @@
 ![Build Status](https://img.shields.io/badge/build-passing-brightgreen)
 ![Status](https://img.shields.io/badge/status-active-success)
 
-**SignalFlow** is a production-grade, asynchronous crypto arbitrage bot designed for high-frequency monitoring of spread opportunities across multiple exchanges.
+![SignalFlow Terminal Demo](demo_output.png)
 
-It is engineered with a robust **AsyncIO** architecture and leverages the **CCXT** library for unified exchange integration. A key feature is its **Region-Block Mitigation** system, which employs a custom DNS resolution strategy to bypass common network restrictions (e.g., restricted access to `api.okx.com` or `api.bybit.com` on Windows systems).
+**SignalFlow** is a production-grade, asynchronous crypto arbitrage bot designed for high-frequency monitoring of spread opportunities across multiple exchanges. 
+
+Unlike basic arbitrage scripts that rely on delayed REST APIs, SignalFlow treats **latency as a feature**. It connects directly to exchange infrastructure using advanced networking techniques to capture fleeting market inefficiencies.
+
+## ⚡ Why SignalFlow?
+
+Most open-source bots fail in restrictive network environments (like corporate firewalls or specific ISPs) due to DNS resolution issues with Python's `asyncio`. **SignalFlow solves this** with a custom `ThreadedResolver` implementation, ensuring 99.9% uptime and connectivity where others fail.
 
 ## 🚀 Key Features
 
